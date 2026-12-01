@@ -1,3 +1,64 @@
 @import "tailwindcss";
+@import "hugo:vars";
 @plugin "@tailwindcss/typography";
 @source "hugo_stats.json";
+
+/* ======== COLORS ======== */
+
+/* ======== BACKGROUNDS ======== */
+
+.background-base {
+    background-color: var(--background);
+}
+
+.background-ink {
+    background-color: var(--ink);
+}
+
+.background-primary {
+    background-color: var(--primary);
+}
+
+.background-secondary {
+    background-color: var(--secondary);
+}
+
+.background-accent {
+    background-color: var(--accent);
+}
+
+/* ======== TEXTS COLORS ======== */
+
+.text-background {
+    color: var(--background);
+}
+
+.text-ink {
+    color: var(--ink);
+}
+
+.text-primary {
+    color: var(--primary);
+}
+
+.text-secondary {
+    color: var(--secondary);
+}
+
+.text-accent {
+    color: var(--accent);
+}
+
+/* ======== FONTS ======== */
+
+@font-face {
+  font-family: "display";
+  src: url("/fonts/SpaceGrotesk-Regular.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+.font-display {
+    font-family: "display";
+}

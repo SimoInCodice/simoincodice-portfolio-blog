@@ -1,12 +1,16 @@
 {{ with resources.Get "css/main.css" }}
-  {{ $opts := dict "minify" (not hugo.IsDevelopment) }}
-  {{ with . | css.TailwindCSS $opts }}
-    {{ if hugo.IsDevelopment }}
-      <link rel="stylesheet" href="{{ .RelPermalink }}">
-    {{ else }}
-      {{ with . | fingerprint }}
-        <link rel="stylesheet" href="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}" crossorigin="anonymous">
-      {{ end }}
-    {{ end }}
+  {{ $cssOpts := dict
+    "externals" (slice "tailwindcss")
+    "vars" (dict
+        "ink" "#191716"
+        "accent" "#f2a34a"
+        "primary" "#697a21"
+        "secondary" "#433633"
+        "background" "#f7f0f5"
+    )
+  }}
+  {{ $tailwindOpts := dict "disableInlineImports" true }}
+  {{ with . | css.Build $cssOpts | css.TailwindCSS $tailwindOpts }}
+    <link rel="stylesheet" href="{{ .RelPermalink }}">
   {{ end }}
 {{ end }}
