@@ -1,0 +1,20 @@
+{
+  "htmlElements": {
+    "tags": [
+      "body",
+      "h1",
+      "head",
+      "html",
+      "main",
+      "meta",
+      "p",
+      "script",
+      "title"
+    ],
+    "classes": [
+      "bg-red-400",
+      "text-red-400"
+    ],
+    "ids": null
+  }
+}
