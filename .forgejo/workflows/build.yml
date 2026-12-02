@@ -6,7 +6,7 @@ on:
 
 jobs:
   test:
-    runs-on: test
+    runs-on: docker
     steps:
       - name: Scarica il codice
         uses: actions/checkout@v4
