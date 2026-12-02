@@ -1,28 +1,24 @@
-# If you prefer the allow list template instead of the deny list, see community template:
-# https://github.com/github/gitignore/blob/main/community/Golang/Go.AllowList.gitignore
-#
-# Binaries for programs and plugins
-*.exe
-*.exe~
-*.dll
-*.so
-*.dylib
+# Cartella di output generata da Hugo
+/public/
 
-# Test binary, built with `go test -c`
-*.test
+# Risorse processate da Hugo (es. immagini ridimensionate, SCSS/JS compilati)
+# Nota: se fai deploy su servizi che non rigenerano le risorse, potresti volerla tenere tracciata
+/resources/_gen/
 
-# Output of the go coverage tool, specifically when used with LiteIDE
-*.out
-
-# Dependency directories (remove the comment below to include it)
-# vendor/
-
-# Go workspace file
-go.work
-go.work.sum
+# File di lock e build temporanei di Hugo
 .hugo_build.lock
 
-# env file
-.env
+# Dipendenze Node.js (se usi Tailwind CSS, PostCSS, npm, ecc.)
+/node_modules/
 
-node_modules
+# File di ambiente locali
+.env
+.env.local
+
+# File di sistema operativi ed editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*~
