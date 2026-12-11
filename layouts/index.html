@@ -1,5 +1,5 @@
 {{ define "main" }}
-<section id="top-section" class="grid grid-cols-1 lg:grid-cols-2 mx-auto px-5 pt-20 pb-25 gap-8">
+<section id="top-section" class="grid grid-cols-1 lg:grid-cols-2 mx-auto px-5 pt-20 pb-25 gap-8 items-center">
     <div id="col-1-top" class="w-full inline-flex flex-col justify-center">
         <h1 class="text-[6rem] text-center font-display font-bold mb-[2rem] max-w-300">
             Codice su misura,<br>
@@ -12,8 +12,8 @@
             <button class="px-6 py-5 font-display font-semibold bg-amber-500 hover:bg-amber-500/80">Scrivimi</button>
         </div>
     </div>
-    <div id="col-2-top" class="w-full inline-flex justify-center mt-[4rem]">
-        <img src="{{ .Resources.Get "profile.jpg" }}" alt="Immagine profilo di SimoInCodice">
+    <div id="col-2-top" class="w-[450px] h-[450px] inline-flex justify-center mt-[4rem]">
+        <img id="profile-img" class="border" src="{{ .Resources.Get "profile1.jpg" }}" alt="Immagine profilo di SimoInCodice" height="450px" width = "450px">
     </div>
 </section>
 <section id="about-section" class="mx-auto grid grid-cols-1 gap-[2rem] px-5 pt-20 pb-25">
