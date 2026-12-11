@@ -59,7 +59,6 @@
       "group-hover:text-amber-500",
       "h-[100vh]",
       "h-[450px]",
-      "h-full",
       "hover:bg-amber-500/80",
       "hover:bg-lime-600/80",
       "hover:text-amber-500",
