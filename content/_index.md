@@ -1,5 +1,5 @@
 +++
-title = "TITOLO"
+title = "SimoInCodice"
 [[projects]]
 name = "Progetto1"
 description = "descrizione1"
