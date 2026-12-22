@@ -1,16 +1,23 @@
 <!DOCTYPE html>
-<html lang="en">
+<html class="scroll-smooth scrollbar-thumb-lime-600 scrollbar-track-lime-600/20" lang="en">
 <head>
   <meta charset="utf-8">
   <title>{{ .Title }}</title>
+  <link rel="icon" href="{{ .Resources.Get "icon.jpg" }}">
   {{ with (templates.Defer (dict "key" "global")) }}
     {{ partial "css.html" . }}
   {{ end }}
 </head>
 <body class="bg-neutral-100 h-[100vh]">
+  <a href="#content"
+     class="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-50
+            focus:bg-white focus:px-4 focus:py-2
+            focus:text-black focus:shadow-lg focus:ring-2 focus:ring-blue-600">
+    Salta al contenuto
+  </a>
   {{ partial "components/header.html" . }}
 
-  <main>
+  <main id="content">
     {{ block "main" . }}{{ end }}
   </main>
 
