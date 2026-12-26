@@ -74,6 +74,7 @@
       "h-[450px]",
       "hover:bg-amber-500/80",
       "hover:bg-lime-600/80",
+      "hover:opacity-100",
       "hover:text-amber-500",
       "inline-flex",
       "items-center",
@@ -91,6 +92,7 @@
       "mt-6",
       "mt-[4rem]",
       "mx-auto",
+      "opacity-70",
       "p-1",
       "p-5",
       "pb-25",
@@ -116,6 +118,7 @@
       "text-lime-700",
       "text-white",
       "top-0",
+      "underline",
       "w-[450px]",
       "w-full",
       "z-10"

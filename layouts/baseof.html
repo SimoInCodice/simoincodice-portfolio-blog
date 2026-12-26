@@ -1,11 +1,24 @@
 <!DOCTYPE html>
-<html class="scroll-smooth scrollbar-thumb-lime-600 scrollbar-track-lime-600/20" lang="en">
+<html class="scroll-smooth scrollbar-thumb-lime-600 scrollbar-track-lime-600/20" lang="{{ .Language.Lang }}">
 <head>
   <meta charset="utf-8">
   <title>{{ .Title }}</title>
+
+  <link rel="canonical" href="{{ .Permalink }}">
+
+  {{ if .IsTranslated }}
+    {{ range .AllTranslations }}
+      <link rel="alternate" hreflang="{{ .Language.Lang }}" href="{{ .Permalink }}">
+      {{ if eq .Language.Lang "it" }}
+        <link rel="alternate" hreflang="x-default" href="{{ .Permalink }}">
+      {{ end }}
+    {{ end }}
+  {{ end }}
+
   {{ with resources.Get "icon.png" }}
     <link rel="icon" href="{{ .RelPermalink }}">
   {{ end }}
+  <!-- COOKIE BANNER STYLE  -->
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orestbida/cookieconsent@3.3.1/dist/cookieconsent.css">
   {{ with (templates.Defer (dict "key" "global")) }}
     {{ partial "css.html" . }}

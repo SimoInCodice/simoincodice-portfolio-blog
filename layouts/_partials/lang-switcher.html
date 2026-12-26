@@ -1,0 +1,10 @@
+{{ range .AllTranslations }}
+    {{ $label := .Language.Params.label | default .Language.LanguageName | default (.Language.Lang | upper) }}
+    {{ if eq .Language.Lang $.Language.Lang }}
+      <span class="font-bold underline" aria-current="true">{{ $label }}</span>
+    {{ else }}
+      <a href="{{ .RelPermalink }}" hreflang="{{ .Language.Lang }}" lang="{{ .Language.Lang }}" class="opacity-70 hover:opacity-100">
+        {{ $label }}
+      </a>
+    {{ end }}
+  {{ end }}

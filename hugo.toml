@@ -1,6 +1,8 @@
 baseURL = 'https://simoincodice.it/'
-locale = 'en-us'
+locale = 'it-IT'
 title = 'My New Hugo Project'
+defaultContentLanguage = "it"
+defaultContentLanguageInSubdir = false
 [build]
   [build.buildStats]
     enable = true
@@ -21,3 +23,14 @@ title = 'My New Hugo Project'
 [security]
   [security.exec]
     allow = ['^(dart-)?sass$', '^go$', '^git$', '^node$', '^postcss$', '^tailwindcss$']
+
+[languages]
+  [languages.it]
+    label = "Italiano"
+    weight = 1
+    title = "Il mio sito"
+
+  [languages.en]
+    label = "English"
+    weight = 2
+    title = "My site"
